@@ -13,6 +13,7 @@ A modern, self-hosted web UI for [PowerDNS](https://www.powerdns.com/). Written 
 - Log in with local accounts, LDAP or OIDC, with optional TOTP.
 - Control who sees and edits what with roles, groups and zone tags.
 - See every change in the activity log, and undo record changes.
+- Switch between light and dark mode, or follow your operating system.
 
 ## Try it
 
